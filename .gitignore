@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+*.zip
+data/*
+!data/bin_enc_16_41.npz
+!data/bin_enc_16_41_ok.npz
+!data/context_32_18_23_tuned.npz
+!data/rank_76_36_1.npz
+!data/rank_76_36_1_ok.npz
